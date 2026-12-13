@@ -1,0 +1,21 @@
+[project]
+name = "homelab-mcp"
+version = "0.1.0"
+description = "Read-only MCP server that lets an AI assistant check home lab services"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+homelab-mcp = "homelab_mcp:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["homelab_mcp"]
